@@ -1,1 +1,1 @@
-Welcome to the Ziit wiki!
+For a guide on how to Deploy Ziit check https://github.com/0PandaDEV/Ziit/wiki/Deploy
