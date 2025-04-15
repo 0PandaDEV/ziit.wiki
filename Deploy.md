@@ -18,7 +18,7 @@ The easiest way to run Ziit is using [Docker Compose](https://github.com/0PandaD
 2. **Build and Start Containers:**
 
    ```bash
-   docker compose up --build -d
+   docker compose up -d
    ```
 
    The application will be available at `http://localhost:3000` (or your configured host/port).
